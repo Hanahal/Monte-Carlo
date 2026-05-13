@@ -189,7 +189,7 @@ AMBER  = "#d97c2b"
 CREAM  = "#f2deb8"
 MUTED  = "#a08060"
 METHOD_COLORS = ["#c9873a", "#d97c2b", "#e8c069", "#a07844"]
-METHOD_NAMES  = ["Yu (2006)", "Potvin", "Mitchell"]
+METHOD_NAMES  = ["Yu (2006)", "Potvin (2005)", "Mitchell (1982)", "Obert y Duvall (1967)"]
  
 def fig_histograms(outputs):
     fig, axes = plt.subplots(2, 2, figsize=(11, 7), tight_layout=True)
